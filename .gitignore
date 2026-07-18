@@ -1,0 +1,9 @@
+node_modules/
+.next/
+dist/
+build/
+*.zip
+.env
+.env.local
+.vercel/
+.DS_Store
